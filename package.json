@@ -1,10 +1,10 @@
 {
-  "name": "@eznix/mcp-gateway",
+  "name": "@iflow-mcp/eznix86-mcp-gateway",
   "version": "1.4.0",
   "description": "MCP Gateway - Aggregate multiple MCP servers into a single gateway",
   "type": "module",
   "bin": {
-    "mcp-gateway": "./dist/index.js"
+    "iflow-mcp_eznix86-mcp-gateway": "./dist/index.js"
   },
   "scripts": {
     "start": "bun run src/index.ts",
